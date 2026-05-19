@@ -1,40 +1,40 @@
 import { Code2, Database, Brain, Briefcase, GraduationCap, Sparkles, Globe, Award } from "lucide-react";
 
 const skills = {
-  languages: ["Python", "TypeScript", "JavaScript", "C", "C++", "C#", "Java", "SQL", "Bash"],
-  aiTools: ["Google ADK", "Vertex AI", "MCP", "A2A", "LangChain", "Keras", "TensorFlow", "Scikit-learn"],
-  technologies: ["Docker", "GCP", "FastAPI", "NumPy", "Pandas", "Git", "React", "Kubernetes"],
+  languages: ["Python", "TypeScript", "JavaScript", "C", "C++", "C#", "SQL", "Bash"],
+  aiTools: ["LangChain", "Google ADK", "Vertex AI", "MCP", "A2A", "RAG", "PyTorch", "Keras", "Scikit-learn", "Transformers"],
+  technologies: ["GCP", "Azure", "Docker", "Kubernetes", "FastAPI", "CI/CD", "NumPy", "Pandas", "Supabase", "SQL Server"],
 };
 
 const experiences = [
   {
-    title: "AI Engineer",
+    title: "AI Engineer → AI Tech Lead",
     company: "StackEasy",
-    period: "June 2025 – Dec 2025",
-    description: "Led development of AI agents on Google ADK & Vertex AI, integrating APIs, MCP, and A2A. Served as tech lead on architecture decisions and deployed solutions on GCP.",
+    period: "June 2025 – Present",
+    description: "Designed and shipped agentic AI systems for enterprise clients — multi-agent orchestration on Vertex AI with Google ADK, MCP, and A2A. Built business-oriented RAG pipelines with hybrid search and per-user access control. Led architecture decisions across Azure, GCP, and on-premise, productionizing LLM solutions beyond PoC with FastAPI, containerization, and Azure Data Factory pipelines.",
   },
   {
     title: "Full Stack Developer",
     company: "Headmind Partners",
     period: "Sept 2024 – March 2025",
-    description: "Web application development with C#.NET MVC. Database management with SQL Server and collaboration with business teams.",
+    description: "Built backend services in C# .NET MVC with SQL Server (tables, stored procedures, query optimization), and responsive frontends in JavaScript, jQuery, and HTML/CSS.",
   },
 ];
 
 const education = [
   {
     school: "42 Paris",
-    degree: "Master in Artificial Intelligence and Data",
-    period: "2023 – Present",
+    degree: "Master in Artificial Intelligence and Database Architecture (RNCP Level 7, Bac+5)",
+    period: "2023 – 2026",
   },
   {
     school: "Université Paris-Cité",
-    degree: "Deep Learning for Biology",
+    degree: "Deep Learning course (Transformers, CNN, RNN, LLM)",
     period: "May 2025",
   },
   {
     school: "Université de Reims",
-    degree: "Bachelor's degree in Maths/Computer Science",
+    degree: "Bachelor's degree in Mathematics & Computer Science",
     period: "2021 – 2023",
   },
 ];
@@ -62,14 +62,12 @@ const About = () => {
               <h2 className="text-3xl font-semibold mt-2">AI Engineer</h2>
             </div>
             <p className="text-lg leading-relaxed text-muted-foreground">
-              I'm an AI Engineer with expertise in developing multi-agent systems and deploying 
-              machine learning solutions on Google Cloud Platform. Currently pursuing a Master's 
-              in Artificial Intelligence at 42 Paris, I specialize in building intelligent systems 
-              using cutting-edge technologies like Google ADK, Vertex AI, and various ML frameworks.
+              AI Engineer building production GenAI systems end-to-end — agentic architectures,
+              multi-agent orchestration, RAG — across Azure, GCP, and on-premise.
             </p>
             <p className="text-lg leading-relaxed text-muted-foreground mt-4">
-              My work focuses on creating autonomous AI agents, implementing RAG systems, and 
-              developing full-stack applications that bridge AI capabilities with practical business needs.
+              Custom ML/DL background underneath, so model selection isn't limited to LLMs when
+              something else is the right tool. Google Cloud Professional Data Engineer certified.
             </p>
           </div>
 
@@ -152,27 +150,38 @@ const About = () => {
             </div>
           </div>
 
-          {/* Languages & Interests */}
-          <div className="md:col-span-6 bg-secondary/30 rounded-3xl p-8 hover:bg-secondary/40 transition-all duration-300 animate-fade-in-up" style={{ animationDelay: "0.45s", opacity: 0 }}>
+          {/* Languages */}
+          <div className="md:col-span-4 bg-secondary/30 rounded-3xl p-8 hover:bg-secondary/40 transition-all duration-300 animate-fade-in-up" style={{ animationDelay: "0.45s", opacity: 0 }}>
             <div className="flex items-center gap-3 mb-4">
               <Globe className="h-6 w-6" />
               <h3 className="text-xl font-semibold">Languages</h3>
             </div>
             <div className="space-y-2">
               <p className="text-muted-foreground"><span className="font-medium text-foreground">French:</span> Native</p>
-              <p className="text-muted-foreground"><span className="font-medium text-foreground">English:</span> Advanced</p>
-              <p className="text-muted-foreground"><span className="font-medium text-foreground">Spanish:</span> Beginner</p>
+              <p className="text-muted-foreground"><span className="font-medium text-foreground">English:</span> C1</p>
             </div>
           </div>
 
-          {/* Interests */}
-          <div className="md:col-span-6 bg-secondary/30 rounded-3xl p-8 hover:bg-secondary/40 transition-all duration-300 animate-fade-in-up" style={{ animationDelay: "0.5s", opacity: 0 }}>
+          {/* Certification */}
+          <div className="md:col-span-4 bg-secondary/30 rounded-3xl p-8 hover:bg-secondary/40 transition-all duration-300 animate-fade-in-up" style={{ animationDelay: "0.5s", opacity: 0 }}>
             <div className="flex items-center gap-3 mb-4">
               <Award className="h-6 w-6" />
+              <h3 className="text-xl font-semibold">Certification</h3>
+            </div>
+            <p className="text-muted-foreground leading-relaxed">
+              <span className="font-medium text-foreground">Google Cloud</span><br />
+              Professional Data Engineer
+            </p>
+          </div>
+
+          {/* Interests */}
+          <div className="md:col-span-4 bg-secondary/30 rounded-3xl p-8 hover:bg-secondary/40 transition-all duration-300 animate-fade-in-up" style={{ animationDelay: "0.55s", opacity: 0 }}>
+            <div className="flex items-center gap-3 mb-4">
+              <Sparkles className="h-6 w-6" />
               <h3 className="text-xl font-semibold">Interests</h3>
             </div>
             <p className="text-muted-foreground leading-relaxed">
-              Mountain biking, running, science, music, and video games
+              Mountain biking, running, underground rap
             </p>
           </div>
 

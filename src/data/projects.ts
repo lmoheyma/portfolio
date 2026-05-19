@@ -1,4 +1,4 @@
-import { Bot, Brain, Network, LayoutDashboard, LucideIcon } from "lucide-react";
+import { Bot, Brain, Network, LayoutDashboard, Film, Navigation, LucideIcon } from "lucide-react";
 
 export interface Project {
   title: string;
@@ -12,6 +12,14 @@ export interface Project {
 }
 
 export const projects: Project[] = [
+  {
+    title: "ClipDecoder",
+    description: "Local-first tool that decodes visual references in YouTube music videos using NVIDIA NIM endpoints. Six-stage pipeline: shot detection with PySceneDetect, frame analysis via Cosmos Reason, cross-referencing with Llama/Nemotron, adversarial verification, and Wikidata enrichment, with real-time SSE streaming to the frontend.",
+    technologies: ["Python", "FastAPI", "TypeScript", "NVIDIA NIM", "PySceneDetect", "Docker"],
+    date: "May 2026",
+    icon: Film,
+    github: "https://github.com/lmoheyma/clip-decoder"
+  },
   {
     title: "Abstract0",
     description: "LLM-driven code sandbox with AI-powered React app generation. Full-stack platform featuring FastAPI backend with Mistral AI agents (Devstral 2), Vite + React frontend, and live Sandpack workspace for real-time code preview and editing.",
@@ -54,6 +62,14 @@ export const projects: Project[] = [
     icon: Brain,
     image: '/projects/MultilayerPerceptron.png',
     github: "https://github.com/lmoheyma/multilayer-perceptron"
+  },
+  {
+    title: "ft_kalman",
+    description: "Kalman filter implementation in C++ to estimate 3D vehicle position from noisy IMU sensors (accelerometer, gyroscope, GPS). Fuses high-frequency inertial data with low-frequency GPS measurements over UDP to maintain accurate state estimation under Gaussian sensor noise.",
+    technologies: ["C++", "Kalman Filter", "Linear Algebra", "UDP", "Sensor Fusion"],
+    date: "June 2025",
+    icon: Navigation,
+    github: "https://github.com/lmoheyma/ft_kalman"
   },
   {
     title: "Inception-Of-Things",

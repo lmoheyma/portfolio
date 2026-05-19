@@ -18,7 +18,17 @@ export const projects: Project[] = [
     technologies: ["Python", "FastAPI", "TypeScript", "NVIDIA NIM", "PySceneDetect", "Docker"],
     date: "May 2026",
     icon: Film,
+    image: '/projects/ClipDecoder.png',
     github: "https://github.com/lmoheyma/clip-decoder"
+  },
+  {
+    title: "ft_kalman",
+    description: "Kalman filter implementation in C++ to estimate 3D vehicle position from noisy IMU sensors (accelerometer, gyroscope, GPS). Fuses high-frequency inertial data with low-frequency GPS measurements over UDP to maintain accurate state estimation under Gaussian sensor noise.",
+    technologies: ["C++", "Kalman Filter", "Linear Algebra", "UDP", "Sensor Fusion"],
+    date: "March 2026",
+    icon: Navigation,
+    image: '/projects/ft_kalman.png',
+    github: "https://github.com/lmoheyma/ft_kalman"
   },
   {
     title: "Abstract0",
@@ -62,14 +72,6 @@ export const projects: Project[] = [
     icon: Brain,
     image: '/projects/MultilayerPerceptron.png',
     github: "https://github.com/lmoheyma/multilayer-perceptron"
-  },
-  {
-    title: "ft_kalman",
-    description: "Kalman filter implementation in C++ to estimate 3D vehicle position from noisy IMU sensors (accelerometer, gyroscope, GPS). Fuses high-frequency inertial data with low-frequency GPS measurements over UDP to maintain accurate state estimation under Gaussian sensor noise.",
-    technologies: ["C++", "Kalman Filter", "Linear Algebra", "UDP", "Sensor Fusion"],
-    date: "June 2025",
-    icon: Navigation,
-    github: "https://github.com/lmoheyma/ft_kalman"
   },
   {
     title: "Inception-Of-Things",

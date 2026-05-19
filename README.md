@@ -1,4 +1,4 @@
-# Portfolio - Louis Moheyma
+# Portfolio - Louis Moheymani
 
 AI Engineer specializing in multi-agent systems and machine learning.
 
@@ -12,21 +12,3 @@ Visit the portfolio at: [https://lmoheyma.github.io/](https://lmoheyma.github.io
 - **UI**: Tailwind CSS, shadcn/ui
 - **Deployment**: GitHub Pages
 - **Icons**: Lucide React
-
-## 📦 Installation
-
-```bash
-npm install
-```
-
-## 🏃 Development
-
-```bash
-npm run dev
-```
-
-## 🏗️ Build
-
-```bash
-npm run build
-```
